@@ -701,3 +701,14 @@ Abdullah Daly
 
 > No LICENSE file is currently present in the repository.
 > Add license information as required by the competition rules before final submission.
+
+---
+
+## Copyright & Attribution
+
+© 2026 **Yusuf Al Shikh Ahmad**. All rights reserved for the original Al-Tariq software, architecture, UI, documentation, prompts, and other original materials created in this repository.
+
+This project integrates third-party services and data sources, including **NASA APIs**, **OpenRouter**, external AI models, and related platform assets. Their names, trademarks, services, data, and other third-party materials remain subject to their respective owners' terms and policies.
+
+Unless a separate license is explicitly provided, publication of this repository does not grant permission to copy, redistribute, modify, or commercially reuse the author's original work.
+
